@@ -32,6 +32,7 @@
     <string name="back_to_clients">Volver a Clientes</string>
     <string name="see_detail">Ver detalle</string>
     <string name="quick_access">Accesos rápidos</string>
+    <string name="featured_content">Contenido destacado</string>
 
     <!-- Inicio -->
     <string name="home_title">Aplicación Navigation Drawer</string>
