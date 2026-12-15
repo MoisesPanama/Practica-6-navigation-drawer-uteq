@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.uteq.appnavviewuteq.HomeFragment"
+        android:label="@string/nav_home">
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_clientes"
+        android:name="com.uteq.appnavviewuteq.ClientesFragment"
+        android:label="@string/nav_clientes">
+        <action
+            android:id="@+id/action_clientes_to_detalle"
+            app:destination="@id/nav_detalle" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_productos"
+        android:name="com.uteq.appnavviewuteq.ProductosFragment"
+        android:label="@string/nav_productos">
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_noticias"
+        android:name="com.uteq.appnavviewuteq.NoticiasFragment"
+        android:label="@string/nav_noticias">
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_revistas"
+        android:name="com.uteq.appnavviewuteq.RevistasFragment"
+        android:label="@string/nav_revistas">
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_videos"
+        android:name="com.uteq.appnavviewuteq.VideosFragment"
+        android:label="@string/nav_videos">
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_tiktok"
+        android:name="com.uteq.appnavviewuteq.TikTokFragment"
+        android:label="@string/nav_tiktok">
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_detalle"
+        android:name="com.uteq.appnavviewuteq.DetalleFragment"
+        android:label="@string/nav_detalle">
+    </fragment>
+</navigation>
