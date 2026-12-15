@@ -1,129 +1,65 @@
 <resources>
-    <string name="app_name">UTEQ NavView</string>
+    <string name="app_name">AppNavViewUTEQ</string>
 
     <!-- Navegación -->
     <string name="nav_home">Inicio</string>
     <string name="nav_clientes">Clientes</string>
     <string name="nav_productos">Productos</string>
-    <string name="nav_noticias">Noticias</string>
-    <string name="nav_revistas">Revistas</string>
-    <string name="nav_videos">Videos</string>
-    <string name="nav_tiktok">TikTok</string>
-    <string name="nav_detalle">Detalle</string>
-    <string name="nav_group_media">Comunidad y Medios UTEQ</string>
+    <string name="nav_noticias">Noticias UTEQ</string>
+    <string name="nav_revistas">Revistas UTEQ</string>
+    <string name="nav_videos">Videos UTEQ</string>
+    <string name="nav_tiktok">TikTok UTEQ</string>
+    <string name="nav_detalle">Detalle del cliente</string>
     <string name="nav_open_drawer">Abrir menú de navegación</string>
-    <string name="nav_back">Volver</string>
 
     <!-- Cabecera del Drawer -->
-    <string name="header_initials">UTEQ</string>
-    <string name="header_title">Portal UTEQ</string>
-    <string name="header_subtitle">Ingeniería de Software · Aplicaciones Móviles</string>
-    <string name="header_badge">Unidad 2 · Navigation Drawer</string>
-    <string name="header_university">Universidad Técnica Estatal de Quevedo</string>
-    <string name="header_portal">Portal Académico &amp; Servicios · UTEQ</string>
+    <string name="header_name">Moisés Panamá</string>
+    <string name="header_career">Ingeniería de Software · UTEQ</string>
+    <string name="header_avatar">Foto de perfil</string>
 
     <!-- Toolbar -->
-    <string name="action_info">Acerca de</string>
-
-    <!-- Contenido compartido -->
-    <string name="badge_welcome">BIENVENIDO</string>
-    <string name="badge_section">SECCIÓN</string>
-    <string name="badge_activo">CLIENTE ACTIVO</string>
-    <string name="back_to_clients">Volver a Clientes</string>
-    <string name="see_detail">Ver detalle</string>
-    <string name="quick_access">Accesos rápidos</string>
-    <string name="featured_content">Contenido destacado</string>
+    <string name="action_info">Información</string>
 
     <!-- Inicio -->
-    <string name="home_title">Aplicación Navigation Drawer</string>
-    <string name="home_description">Arquitectura basada en DrawerLayout + NavHostFragment con Jetpack Navigation Component y Material Design 3. Explora cada módulo desde el menú lateral.</string>
-    <string name="home_card_clients_title">Clientes</string>
-    <string name="home_card_clients_desc">Gestión de contactos y navegación a detalle con Bundle.</string>
-    <string name="home_card_media_title">Comunidad y Medios</string>
-    <string name="home_card_media_desc">Noticias, revistas científicas, videos y TikTok UTEQ.</string>
-    <string name="home_card_products_title">Productos</string>
-    <string name="home_card_products_desc">Catálogo institucional presentado con tarjetas Material 3.</string>
+    <string name="title_home">INICIO DE LA APP</string>
+    <string name="desc_home">Bienvenido. Abre el menú ☰ para explorar las secciones de la aplicación.</string>
 
     <!-- Clientes -->
-    <string name="clients_title">Directorio de Clientes</string>
-    <string name="clients_description">Selecciona un cliente para enviar sus datos a la pantalla de detalle mediante un Bundle de navegación.</string>
-    <string name="client1_name">María Fernanda López</string>
-    <string name="client1_info">maria.lopez@uteq.edu.ec · Docente</string>
-    <string name="client1_detail">Docente de la carrera de Ingeniería de Software. Coordina proyectos de vinculación con la comunidad y el laboratorio de desarrollo móvil de la UTEQ.</string>
-    <string name="client2_name">Carlos Andrés Mejía</string>
-    <string name="client2_info">carlos.mejia@empresa.com · Insumos Agrícolas Quevedo</string>
-    <string name="client2_detail">Representante comercial de Insumos Agrícolas Quevedo. Mantiene convenios de prácticas preprofesionales con la Facultad de Ciencias de la Ingeniería.</string>
-    <string name="client3_name">Andrea Sofía Vera</string>
-    <string name="client3_info">andrea.vera@uteq.edu.ec · Egresada</string>
-    <string name="client3_detail">Egresada de Ingeniería de Software y desarrolladora de aplicaciones Android. Participa en el semillero de investigación de tecnologías móviles.</string>
-    <string name="detail_title">Detalle del Cliente</string>
-    <string name="detail_status">Estado: Activo</string>
-    <string name="detail_info_label">Información de contacto y perfil</string>
-    <string name="detail_no_data">Sin información disponible</string>
+    <string name="title_clientes">CLIENTES</string>
+    <string name="desc_clientes">Consulta la lista de clientes y abre el detalle de cada uno.</string>
+    <string name="btn_ver_detalles">Ver Detalles</string>
+
+    <!-- Detalle -->
+    <string name="title_detalle">Detalle del Cliente</string>
+    <string name="desc_detalle">Pantalla secundaria: la flecha ← de la barra superior regresa a Clientes.</string>
 
     <!-- Productos -->
-    <string name="products_title">Productos y Servicios</string>
-    <string name="products_description">Catálogo de servicios académicos y tecnológicos que ofrece la universidad a estudiantes y empresas.</string>
-    <string name="product1_title">Licencias de Software</string>
-    <string name="product1_desc">Acceso a herramientas de desarrollo, diseño y ofimática para laboratorios UTEQ.</string>
-    <string name="product2_title">Soporte Técnico</string>
-    <string name="product2_desc">Mantenimiento de equipos y asistencia especializada para la comunidad universitaria.</string>
-    <string name="product3_title">Capacitación Empresarial</string>
-    <string name="product3_desc">Cursos y talleres de transformación digital impartidos por docentes de la UTEQ.</string>
+    <string name="title_productos">PRODUCTOS</string>
+    <string name="desc_productos">Catálogo de productos disponibles.</string>
 
     <!-- Noticias -->
-    <string name="news_title">Noticias UTEQ</string>
-    <string name="news_description">Acontecimientos y anuncios oficiales de la Universidad Técnica Estatal de Quevedo.</string>
-    <string name="news1_title">Nueva acreditación internacional</string>
-    <string name="news1_desc">La UTEQ recibe reconocimiento por la calidad de sus programas de ingeniería.</string>
-    <string name="news2_title">Feria de innovación tecnológica</string>
-    <string name="news2_desc">Estudiantes presentan prototipos de aplicaciones móviles y soluciones IoT.</string>
-    <string name="news3_title">Convenio de vinculación</string>
-    <string name="news3_desc">Nuevas oportunidades de prácticas preprofesionales para estudiantes de software.</string>
+    <string name="title_noticias">NOTICIAS UTEQ</string>
+    <string name="desc_noticias">Últimas noticias y comunicados institucionales.</string>
 
     <!-- Revistas -->
-    <string name="journals_title">Revistas Científicas</string>
-    <string name="journals_description">Publicaciones indexadas de la UTEQ para la difusión de investigación académica.</string>
-    <string name="journal1_title">Revista Ciencia y Tecnología</string>
-    <string name="journal1_desc">Artículos de ingeniería, agroindustria y ciencias ambientales.</string>
-    <string name="journal2_title">Revista de Ciencias Empresariales</string>
-    <string name="journal2_desc">Investigación aplicada a la gestión y la economía regional.</string>
-    <string name="journal3_title">Revista de Educación Superior</string>
-    <string name="journal3_desc">Estudios sobre innovación docente y tecnologías del aprendizaje.</string>
+    <string name="title_revistas">REVISTAS UTEQ</string>
+    <string name="desc_revistas">Publicaciones científicas y revistas académicas.</string>
 
     <!-- Videos -->
-    <string name="videos_title">Videos Institucionales</string>
-    <string name="videos_description">Contenido audiovisual oficial sobre la vida universitaria y los proyectos UTEQ.</string>
-    <string name="video1_title">Recorrido por el campus</string>
-    <string name="video1_desc">Conoce las instalaciones, laboratorios y áreas verdes de la universidad.</string>
-    <string name="video2_title">Testimonios de egresados</string>
-    <string name="video2_desc">Experiencias de profesionales formados en la UTEQ.</string>
-    <string name="video3_title">Proyectos de vinculación</string>
-    <string name="video3_desc">Impacto de la universidad en las comunidades de la provincia de Los Ríos.</string>
+    <string name="title_videos">VIDEOS UTEQ</string>
+    <string name="desc_videos">Contenido audiovisual y transmisiones oficiales.</string>
 
     <!-- TikTok -->
-    <string name="tiktok_title">UTEQ en TikTok</string>
-    <string name="tiktok_description">Contenido corto y dinámico que muestra la cultura universitaria desde una mirada estudiantil.</string>
-    <string name="tiktok1_title">Día del estudiante</string>
-    <string name="tiktok1_desc">Momentos destacados de la celebración universitaria.</string>
-    <string name="tiktok2_title">Reto del laboratorio</string>
-    <string name="tiktok2_desc">Estudiantes resuelven desafíos de programación en tiempo récord.</string>
-    <string name="tiktok3_title">Tips para futuros ingenieros</string>
-    <string name="tiktok3_desc">Recomendaciones de docentes y egresados para la vida profesional.</string>
-
-    <!-- Acerca de -->
-    <string name="about_title">Acerca de esta práctica</string>
-    <string name="about_message">App NavView UTEQ · Arquitectura Navigation Drawer con Jetpack Navigation y Material 3.</string>
-    <string name="about_accept">Entendido</string>
+    <string name="title_tiktok">TIKTOK UTEQ</string>
+    <string name="desc_tiktok">Videos cortos y novedades de la comunidad.</string>
 
     <!-- Accesibilidad -->
-    <string name="cd_home_icon">Ícono de inicio</string>
-    <string name="cd_clients_icon">Ícono de clientes</string>
-    <string name="cd_products_icon">Ícono de productos</string>
-    <string name="cd_news_icon">Ícono de noticias</string>
-    <string name="cd_journals_icon">Ícono de revistas</string>
-    <string name="cd_videos_icon">Ícono de videos</string>
-    <string name="cd_tiktok_icon">Ícono de TikTok</string>
-    <string name="cd_info_icon">Ícono de información</string>
-    <string name="cd_avatar">Iniciales institucionales UTEQ</string>
+    <string name="cd_icon_home">Ícono de inicio</string>
+    <string name="cd_icon_clientes">Ícono de clientes</string>
+    <string name="cd_icon_detalle">Ícono de detalle del cliente</string>
+    <string name="cd_icon_productos">Ícono de productos</string>
+    <string name="cd_icon_noticias">Ícono de noticias</string>
+    <string name="cd_icon_revistas">Ícono de revistas</string>
+    <string name="cd_icon_videos">Ícono de videos</string>
+    <string name="cd_icon_tiktok">Ícono de TikTok</string>
 </resources>
